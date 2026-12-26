@@ -4,7 +4,7 @@ Can you tell fake news from real news by *how* a headline is written, without ch
 
 We extracted lexical, emotional and stylistic features from Indian news headlines, measured how they differ between real and fake ones, and trained a logistic regression on them. It reached **89.3% test accuracy** (always guessing "real" would get about 66% on the cleaned data).
 
-Built as a course project for CS215 at IIT Bombay.
+Built as a course project for CS215 at IIT Bombay by Samhitha Poladi, Advay Mayank, Riddhima Singh and Pranav Raj.
 
 ## Data
 
@@ -59,11 +59,3 @@ We used the Indian Fake News Dataset (IFND), a public CSV on Kaggle containing h
 
 Python, pandas, NumPy, SciPy, scikit-learn, VADER, TextBlob, Matplotlib, Seaborn
 
-## Team
-
-| Member | Contribution |
-|---|---|
-| Advay | Data cleaning, Cohen's d testing, logistic regression |
-| Pranav | Stylistic features, robustness analysis |
-| Riddhima | Lexical features, permutation importance |
-| Samhitha | Emotion features, result merging, p-value testing, pipeline, report |
